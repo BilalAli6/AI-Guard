@@ -172,7 +172,7 @@ The complete source, test suite and FYP-1 report are shared on request. [Message
 
 Framework import, the matching pipeline and testing were built together.
 
-Final-year project (F26-071), BS Cyber Security, FAST-NUCES Islamabad. Supervised by Dr. Qaiser Shafi and co-supervised by Adeela Waqar (PKCERT).
+Final-year project (F26-071), BS Cyber Security, FAST-NUCES Islamabad. Supervised by Dr. Qaisar Shafi and co-supervised by Adeela Waqar (PKCERT).
 
 ## License
 
