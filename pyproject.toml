@@ -1,0 +1,22 @@
+[project]
+name = "aiguard-core"
+version = "0.1.0"
+description = "Core sample of AI Guard, an evidence-driven AI governance platform for banks"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Muhammad Bilal Ali Saif" }, { name = "Syed M Umair" }]
+dependencies = ["defusedxml>=0.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["aiguard_core"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
