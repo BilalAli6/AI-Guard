@@ -1,0 +1,15 @@
+{
+  "exported_at": "2026-11-28",
+  "policies": [
+    {"displayName": "Require MFA for all apps", "state": "enabled",
+     "conditions": {"applications": {"includeApplications": ["All"]}, "users": {"includeUsers": ["All"]}},
+     "grantControls": {"operator": "OR", "builtInControls": ["mfa"]},
+     "sessionControls": {"signInFrequency": {"value": 30, "type": "minutes"}}},
+    {"displayName": "Block legacy authentication", "state": "enabled",
+     "conditions": {"clientAppTypes": ["other", "exchangeActiveSync"], "applications": {"includeApplications": ["All"]}},
+     "grantControls": {"operator": "OR", "builtInControls": ["block"]}},
+    {"displayName": "Require compliant device", "state": "enabled",
+     "conditions": {"applications": {"includeApplications": ["All"]}},
+     "grantControls": {"operator": "AND", "builtInControls": ["compliantDevice"]}}
+  ]
+}

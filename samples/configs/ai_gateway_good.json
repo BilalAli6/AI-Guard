@@ -1,0 +1,10 @@
+{
+  "gateway": "ai-gw-prod-01",
+  "exported_at": "2026-12-01",
+  "auth": {"mfa_required": true, "public_access": false, "session_timeout_minutes": 15},
+  "dlp": {"enabled": true, "prompt_injection_filter": true},
+  "data": {"pii_redaction": true, "minimization": true},
+  "logging": {"enabled": true, "retention_days": 180},
+  "testing": {"retest_cadence_days": 90, "findings_tracked": true},
+  "devices": {"mdm_required": true, "block_unmanaged": true}
+}

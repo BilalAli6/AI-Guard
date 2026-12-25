@@ -1,0 +1,11 @@
+{
+  "exported_at": "2026-11-28",
+  "policies": [
+    {"displayName": "Require MFA (report-only)", "state": "enabledForReportingButNotEnforced",
+     "conditions": {"applications": {"includeApplications": ["All"]}},
+     "grantControls": {"operator": "OR", "builtInControls": ["mfa"]}},
+    {"displayName": "Old VPN policy", "state": "disabled",
+     "conditions": {"applications": {"includeApplications": ["All"]}},
+     "grantControls": {"builtInControls": ["compliantDevice"]}}
+  ]
+}

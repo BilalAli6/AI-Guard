@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GroupPolicy exported="2026-11-30" name="AI-Workstation-Baseline">
+  <Computer>
+    <Setting name="RequireMFA" state="Enabled"/>
+    <Setting name="InteractiveLogon_MachineInactivityLimit" value="900"/>
+    <Setting name="AutoMDMEnrollment" state="Enabled"/>
+    <Setting name="BlockUnmanagedDevices" state="Enabled"/>
+    <Setting name="AuditLogonEvents" value="Success, Failure"/>
+    <Setting name="RetentionDays" value="180"/>
+    <Setting name="DenyAnonymousAccess" state="Enabled"/>
+    <Setting name="DLPEnabled" state="Enabled"/>
+  </Computer>
+</GroupPolicy>

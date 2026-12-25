@@ -1,0 +1,7 @@
+{
+  "gateway": "ai-gw-prod-03",
+  "exported_at": "2026-12-02",
+  "auth": {"mfa_required": true, "public_access": false},
+  "dlp": {"enabled": true},
+  "logging": {"enabled": true, "retention_days": 120}
+}

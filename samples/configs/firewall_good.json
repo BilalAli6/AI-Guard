@@ -1,0 +1,5 @@
+{"device": "fw-edge-01", "exported_at": "2026-12-01", "default_inbound": "deny",
+ "rules": [
+  {"name": "https-to-gateway", "direction": "inbound", "action": "allow", "source": "203.0.113.0/24", "destination": "10.0.5.10", "port": "443", "protocol": "tcp"},
+  {"name": "admin-from-jump", "direction": "inbound", "action": "allow", "source": "10.9.0.5", "destination": "10.0.5.10", "port": "22", "protocol": "tcp"}
+ ]}

@@ -1,0 +1,5 @@
+{"device": "fw-edge-02", "exported_at": "2026-12-01", "default_inbound": "allow",
+ "rules": [
+  {"name": "temp-rdp", "direction": "inbound", "action": "allow", "source": "any", "destination": "10.0.5.10", "port": "3389", "protocol": "tcp"},
+  {"name": "debug-all", "direction": "inbound", "action": "allow", "source": "0.0.0.0/0", "destination": "any", "port": "any", "protocol": "any"}
+ ]}

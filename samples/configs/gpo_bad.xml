@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GroupPolicy exported="2026-11-30" name="Legacy-Workstation-Baseline">
+  <Computer>
+    <Setting name="RequireMFA" state="Disabled"/>
+    <Setting name="InteractiveLogon_MachineInactivityLimit" value="14400"/>
+    <Setting name="AutoMDMEnrollment" state="Disabled"/>
+    <Setting name="BlockUnmanagedDevices" state="Disabled"/>
+    <Setting name="AuditLogonEvents" value="No auditing"/>
+    <Setting name="RetentionDays" value="7"/>
+    <Setting name="DenyAnonymousAccess" state="Disabled"/>
+    <Setting name="DLPEnabled" state="Disabled"/>
+  </Computer>
+</GroupPolicy>

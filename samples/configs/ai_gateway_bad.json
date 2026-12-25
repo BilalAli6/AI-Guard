@@ -1,0 +1,10 @@
+{
+  "gateway": "ai-gw-staging-02",
+  "exported_at": "2026-12-01",
+  "auth": {"mfa_required": false, "public_access": true, "session_timeout_minutes": 240},
+  "dlp": {"enabled": false, "prompt_injection_filter": false},
+  "data": {"pii_redaction": false, "minimization": true},
+  "logging": {"enabled": true, "retention_days": 14},
+  "testing": {"retest_cadence_days": 365, "findings_tracked": false},
+  "devices": {"mdm_required": false, "block_unmanaged": false}
+}
